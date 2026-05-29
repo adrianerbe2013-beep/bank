@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История операций</title>
+    <style>
+        /* Базовые стили */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f8fafc;
+            color: #334155;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Контейнер для всей истории */
+        .history-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            max-width: 700px;
+        }
+
+        /* Заголовок */
+        h1 {
+            color: #1e293b;
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 24px;
+            font-weight: 700;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 12px;
+        }
+
+        /* Стилизация блока с данными */
+        .history-data {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+            font-family: 'Courier New', Courier, monospace; /* Моноширинный шрифт для сырых данных */
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.6;
+            white-space: pre-wrap; /* Сохраняет переносы строк, если данные приходят текстом */
+            max-height: 400px;
+            overflow-y: auto; /* Добавляет скролл, если история очень длинная */
+        }
+
+        /* Красивый скроллбар для длинного списка */
+        .history-data::-webkit-scrollbar {
+            width: 8px;
+        }
+        .history-data::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 10px;
+        }
+        .history-data::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+        .history-data::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="history-container">
+    <h1>История операций</h1>
+
+    <div class="history-data">
+        {{ history_operation }}
+    </div>
+</div>
+
+</body>
+</html>

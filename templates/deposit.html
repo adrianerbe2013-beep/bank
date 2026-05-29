@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пополнение счета</title>
+    <style>
+        /* Базовые стили и центрирование */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Карточка формы */
+        .deposit-card {
+            background-color: #ffffff;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            max-width: 380px;
+            box-sizing: border-box;
+        }
+
+        /* Заголовок */
+        h1 {
+            color: #1e293b;
+            font-size: 22px;
+            margin-top: 0;
+            margin-bottom: 24px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        /* Вертикальная разметка формы */
+        .form-layout {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        /* Стилизация поля ввода */
+        input[type="number"] {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 16px;
+            box-sizing: border-box;
+            outline: none;
+            transition: all 0.2s ease-in-out;
+            color: #334155;
+        }
+
+        /* Эффект при клике на поле */
+        input[type="number"]:focus {
+            border-color: #6366f1;
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+        }
+
+        /* Кнопка пополнения */
+        button {
+            width: 100%;
+            background-color: #6366f1;
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+
+        /* Эффекты кнопки */
+        button:hover {
+            background-color: #4f46e5;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+<div class="deposit-card">
+    <h1>Пополните свой счёт!</h1>
+
+    <form method="POST" class="form-layout">
+        <input type="number" name="num" placeholder="Введите сумму" required min="1">
+        <button type="submit">Пополнить</button>
+    </form>
+</div>
+
+</body>
+</html>

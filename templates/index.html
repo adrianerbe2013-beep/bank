@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Добро пожаловать в Банк</h1>
+    <p>Ваше имя: {{ name }}</p>
+    <p>Ваш номер: {{ phone }}</p>
+    <p>Ваш баланс: {{ balance }}</p>
+
+    <div class="actions">
+        <a href="/deposit">Пополнить баланс</a><br>
+        <a href="/withdraw">Оплатить или снять</a><br>
+        <a href="/history">История операций</a>
+    </div>
+
+</body>
+</html>
